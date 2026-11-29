@@ -1,0 +1,16 @@
+{
+  "id": "20261129210808-bdfdb2",
+  "createdAt": "2026-11-29T21:08:08.093451Z",
+  "projectFileName": "clearfiles-android (3).zip",
+  "options": {
+    "appName": "ClearFiles",
+    "packageName": "com.maindmitri.clearfiles",
+    "versionName": "3.0.0",
+    "versionCode": 3,
+    "orientation": "portrait",
+    "permissions": [
+      "storage"
+    ],
+    "signing": "debug"
+  }
+}
