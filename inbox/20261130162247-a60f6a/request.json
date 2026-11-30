@@ -1,0 +1,17 @@
+{
+  "id": "20261130162247-a60f6a",
+  "createdAt": "2026-11-30T16:22:47.427933Z",
+  "projectFileName": "wikkeo-poster-appbuilder-v4.4.1.zip",
+  "options": {
+    "appName": "Wikkeo Poster",
+    "packageName": "com.maindmitri.wikkeoposter",
+    "versionName": "4.4.1",
+    "versionCode": 28,
+    "orientation": "portrait",
+    "permissions": [
+      "internet",
+      "notifications"
+    ],
+    "signing": "debug"
+  }
+}
