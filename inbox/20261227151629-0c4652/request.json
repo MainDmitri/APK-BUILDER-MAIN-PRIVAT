@@ -1,0 +1,21 @@
+{
+  "id": "20261227151629-0c4652",
+  "createdAt": "2026-12-27T15:16:30.636395Z",
+  "projectFileName": "pult-tool-2.9.0 (1).zip",
+  "options": {
+    "appName": "Пульт Тул",
+    "packageName": "com.pultitool.remote",
+    "versionName": "2.9.0",
+    "versionCode": 12,
+    "orientation": "portrait",
+    "permissions": [
+      "internet",
+      "wifi",
+      "vibration",
+      "storage",
+      "microphone"
+    ],
+    "signing": "debug"
+  },
+  "icon": "icon.jpeg"
+}
