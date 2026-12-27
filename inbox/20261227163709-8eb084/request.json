@@ -1,0 +1,17 @@
+{
+  "id": "20261227163709-8eb084",
+  "createdAt": "2026-12-27T16:37:09.306563Z",
+  "projectFileName": "pult-speaker-tv-1.0.0.zip",
+  "options": {
+    "appName": "Пульт Колонка ТВ",
+    "packageName": "com.pultitool.speaker.tv",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "orientation": "landscape",
+    "permissions": [
+      "internet",
+      "wifi"
+    ],
+    "signing": "debug"
+  }
+}
