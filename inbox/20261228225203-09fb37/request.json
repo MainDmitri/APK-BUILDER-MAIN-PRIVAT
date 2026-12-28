@@ -1,0 +1,22 @@
+{
+  "id": "20261228225203-09fb37",
+  "createdAt": "2026-12-28T22:52:03.941774Z",
+  "projectFileName": "TenevoyGorod-1.0.2.zip",
+  "options": {
+    "appName": "Теневой Город",
+    "packageName": "com.margycode.shadowcity",
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "orientation": "landscape",
+    "permissions": [
+      "vibration"
+    ],
+    "signing": "debug",
+    "pullToRefresh": false,
+    "keepScreenOn": false,
+    "allowZoom": false,
+    "clearCacheOnStart": false,
+    "splashEnabled": false,
+    "splashTitle": "Теневой Город"
+  }
+}
