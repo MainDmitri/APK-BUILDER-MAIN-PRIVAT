@@ -1,0 +1,22 @@
+{
+  "id": "20261228125016-ca336a",
+  "createdAt": "2026-12-28T12:50:16.114344Z",
+  "projectFileName": "glist-attack (3).zip",
+  "options": {
+    "appName": "Глист-Атака: Vice",
+    "packageName": "com.maindmitri.glistattack",
+    "versionName": "2.1.0",
+    "versionCode": 3,
+    "orientation": "landscape",
+    "permissions": [
+      "vibration"
+    ],
+    "signing": "debug",
+    "pullToRefresh": false,
+    "keepScreenOn": false,
+    "allowZoom": false,
+    "clearCacheOnStart": false,
+    "splashEnabled": false,
+    "splashTitle": "Глист-Атака: Vice"
+  }
+}
