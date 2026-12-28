@@ -1,0 +1,22 @@
+{
+  "id": "20261228161436-ac5064",
+  "createdAt": "2026-12-28T16:14:37.847666Z",
+  "projectFileName": "apex-ridge-android.zip",
+  "options": {
+    "appName": "Apex Ridge",
+    "packageName": "com.maindmitri.apexridge",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "orientation": "landscape",
+    "permissions": [
+      "vibration"
+    ],
+    "signing": "debug",
+    "pullToRefresh": false,
+    "keepScreenOn": false,
+    "allowZoom": false,
+    "clearCacheOnStart": false,
+    "splashEnabled": false,
+    "splashTitle": "Apex Ridge"
+  }
+}
