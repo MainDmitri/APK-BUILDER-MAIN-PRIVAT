@@ -1,0 +1,21 @@
+{
+  "id": "20261229093258-06c726",
+  "createdAt": "2026-12-29T09:32:58.921214Z",
+  "projectFileName": "pult-tool-2.17.0.zip",
+  "options": {
+    "appName": "Aпульт tool",
+    "packageName": "com.pultitool.remote",
+    "versionName": "2.17.0",
+    "versionCode": 21,
+    "orientation": "portrait",
+    "permissions": [
+      "internet",
+      "wifi",
+      "vibration",
+      "storage",
+      "microphone"
+    ],
+    "signing": "debug"
+  },
+  "icon": "icon.jpeg"
+}
